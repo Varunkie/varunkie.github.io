@@ -1,6 +1,4 @@
-import { TbArrowBigRight } from "react-icons/tb";
-import { TbMailHeart  } from "react-icons/tb";
-import { TbHeart } from "react-icons/tb";
+import { TbMailHeart, TbMailOpened, TbHeart, TbArrowBigRight } from "react-icons/tb";
 
 export const BaseButton = ({ className = "", children, ...rest }) => {
     return (
@@ -25,6 +23,15 @@ export const ArrowButton = ({ className = "", children, onClick = () => {}, sele
             onClick={onClick}>
             <TbArrowBigRight className="w-7 h-7 pointer-events-none" />
             <span className={`cursor-pointer ${selectable ? "select-all" : ""}`}>{children}</span>
+        </BaseButton>  
+    );
+};
+
+export const OpenButton = ({ className = "", selectable, children, ...rest }) => {
+    return (
+        <BaseButton className={`py-3 px-4 sm:px7 space-x-2 ${className}`} {...rest}>
+            <span className={`cursor-pointer ${selectable ? "select-all" : ""}`}>{children}</span>
+            <TbMailOpened className="w-7 h-7 pointer-events-none" />
         </BaseButton>  
     );
 };

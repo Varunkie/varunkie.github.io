@@ -6,7 +6,7 @@ export const WaveWith = ({ className = "fill-dark-cyan", children,
     return (
         <div className={`w-full ${className} flex relative justify-center z-10`} {...rest}>
             <HardText id="c1"
-                className={`w-full h-20 flex justify-center font-extrabold text-6xl` }
+                className={`w-full h-16 flex justify-center font-extrabold text-6xl` }
                 viewport="0.625 -53.44183349609375 225 70.94506072998047"
                 alignment="middle" anchor="middle" offset="0px" 
                 value={value}>

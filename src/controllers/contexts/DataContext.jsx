@@ -5,7 +5,7 @@ export const Context = createContext();
 const template = {};
 
 const Provider = ({ children }) => {
-  const [localData, setLocalData] = useLocalStorage("local-data", template);
+  const [localData, setLocalData] = useLocalStorage("local-data-v2a", template);
 
   return (
     <Context.Provider value={{ localData, setLocalData }}>

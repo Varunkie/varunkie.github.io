@@ -8,7 +8,7 @@ export const WindowWithBackground = ({ className = "", children, ...rest }) => {
 
 export const WindowWithBorder = ({ className = "", children, ...rest }) => {
     return (
-        <div className={`py-6 px-1 sm:px-4 ${className} bg-div flex flex-col relative mx-auto border-t-olive border-b-olive border-t-8 border-b-8 rounded-2xl overflow-hidden z-10`} {...rest}>
+        <div className={`py-6 px-1 sm:px-4 ${className} bg-div flex flex-col relative mx-auto border-t-div-border border-b-div-border border-t-8 border-b-8 rounded-2xl overflow-hidden z-10`} {...rest}>
             {children}
         </div>
     )

@@ -11,25 +11,27 @@
   --font-lilita-one: "Lilita One", sans-serif;
 
   --color-font: #473944;
-  --color-font-bold: #473944;
-  --color-div: #DBEEF3;
-  --color-div-bold: #7fe6e6;
-  
-  --color-line: #f96589;
-  --color-line-hover: #f96589;
-  --color-button: #448EE4;
-  --color-button-hover: #448EE4;
+  --color-font-bold: #ffbb00;
+
+  --color-div: #fef3c6;
+  --color-div-bg: #b3a56f;
+  --color-div-border: #333944;
+
+  --color-button: #333944;
+  --color-button-hover: #333944;
+
+  --color-icon: var(--color-div);
+  --color-icon-bold: var(--color-font-bold);
+  --color-icon-hover: var(--color-div);
+
+  --color-line: #333944;
+  --color-line-hover: #333944;
+
   --color-select: #F9D0F9;
   --color-select-bold: #C471CD;
-  --color-icon: #eb3677;
-  --color-icon-hover: #e247a3;
+
   --color-nav-item: #f884a1;
   --color-nav-item-hover: #f884a1;
-
-  --color-light-cyan: #7fe6e6;
-  --color-dark-cyan: #448EE4;
-  --color-light-sky: #DBEEF3;
-  --color-dark-sky: #448EE4;
 }
 
 /* Customs */

@@ -24,7 +24,7 @@ import sparkle_cyan_small from "./sparkles/SparkleCyanSmall.svg";
 import sparkle_cyan_aboutme_cyan from "./sparkles/Sparkle_AboutMe_Cyan.svg";
 import sparkle_cyan_aboutme_black from "./sparkles/Sparkle_AboutMe_Black.svg";
 
-import logo from "./pages/logo.svg";
+import logo from "./pages/civ_logo.svg";
 import penguin from "./pages/penguin.png";
 
 export const blobs = { 

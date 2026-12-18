@@ -1,19 +1,17 @@
 {
   "header": {
-    "title": "SuuLore",
     "subtitles": {
-      "name": "Edu",
-      "age": "Penguin",
-      "party": "Party"
+      "firstname": "Edu",
+      "lastname": "Party",
+      "addon": "Casinos y Putes incluidos!"
     }
   },
 
   "main": {
-    "title": "Hola!",
+    "title": "Misiva",
     "contents": {
-      "explication": "Has sido seleccionado entre una gran lista de personas para ser un <0>PINGUINO</0> en la <1>GRAN FIESTA</1> que se avecina, pero para confirmar tu participación es necesario determinar tu <2>pinguino interior</2>. Ten a mano tu invitación y preparate para una serie de preguntas que determinará <3>TODO</3>.",
-      "caption": "Este proceso es <0>irreversible</0> y no prometo que no haya trampa, pero ya estas acostumbrado a estas cosas. <0>¡Ni se te ocurra hacer trampa! ¿eh?</0>",
-      "thanks": "¡Espero disfrutes este test de personalidad!"
+      "explication": "Un furro rosado antropomorfico se acerca hacia ti para entregar una <0>misiva urgente</0>. Sin muchas explicaciones se va, dejando en tus manos un pergamino solo para tu persona, <1>¿Qué será?</1>",
+      "caption": "No sabes si abrirlo, podria ser una trampa de tu <0>enemigo jurado</0>, un engaño de paises vecinos... <1>¡Cualquier cosa!</1> ¿De verdad estas listo para la <2>responsabilidad</2> que caerra el conocimiento? <3>¡Aun tienes tiempo de retractarte!</3>"
     }
   }
 }

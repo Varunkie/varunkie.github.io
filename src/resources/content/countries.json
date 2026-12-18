@@ -1,0 +1,142 @@
+[
+    {
+        "code": "POL",
+        "name": "Polonia",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/330px-Flag_of_Poland.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+
+        "multi": [1.5, 0.5, 2, 1]
+    },
+    {
+        "code": "TAI",
+        "name": "Tailandia",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/330px-Flag_of_Thailand.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+
+        "multi": [1, 0.5, 2, 1.5]
+    },
+    {
+        "code": "CAN",
+        "name": "Canada",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Flag_of_Canada_%28Pantone%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original",
+
+        "multi": [0.5, 1.5, 2, 1]
+    },
+    {
+        "code": "AUS",
+        "name": "Australia",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_Australia.svg/1280px-Flag_of_Australia.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+
+        "multi": [1.5, 1, 2, 0.5]
+    },
+    {
+        "code": "VEN",
+        "name": "Venezuela",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjIuaWF0S-KSUV2o3rbHHEwVvCdVxbRdW0Gc4tyJ5Ibw&s=10",
+
+        "multi": [1, 1.5, 2, 0.5]
+    },
+    {
+        "code": "USA",
+        "name": "Estados Unidos",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uDhMgy8HfO7g5TT9TiG6KXUdeR38yY2oygXYBZRK2Q&s",
+
+        "multi": [2, 0.5, 1.5, 1]
+    },
+    {
+        "code": "COL",
+        "name": "Colombia",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1fcBysp-l0hRQzsXP_empkPSnsfli-TSap_1gUanGuw&s=10",
+
+        "multi": [2, 0.5, 1, 1.5]
+    },
+    {
+        "code": "ALE",
+        "name": "Alemania",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/1280px-Flag_of_Germany.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+
+        "multi": [2, 1.5, 1, 0.5]
+    },
+    {
+        "code": "NOR",
+        "name": "Noruega",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBDRR4DrJ4oBimkP5xT6YVWY0gcUuUmgs3zXDqeCdPUg&s=10",
+
+        "multi": [2, 1, 1.5, 0.5]
+    },
+    {
+        "code": "ESP",
+        "name": "España",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4xzev2OrtHUJNqSBayvLMHBRbISImpyYqOSa7vHbUFA&s",
+
+        "multi": [2, 1, 0.5, 1.5]
+    },
+    {
+        "code": "ITA",
+        "name": "Italia",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/1280px-Flag_of_Italy.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+
+        "multi": [1.5, 2, 0.5, 1]
+    },
+    {
+        "code": "FRA",
+        "name": "Francia",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/330px-Flag_of_France.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+
+        "multi": [1.5, 2, 1, 0.5]
+    },
+    {
+        "code": "GRE",
+        "name": "Grecia",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnUopTKyrEnZFU7GKZS2OacYtdYLH45v7tb4wlXtvKCQ&s=10",
+
+        "multi": [1, 2, 0.5, 1.5]
+    },
+    {
+        "code": "EGI",
+        "name": "Egipto",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flag_of_Egypt_%28darker_shade_of_gold%29.svg/1280px-Flag_of_Egypt_%28darker_shade_of_gold%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+
+        "multi": [0.5, 2, 1, 1.5]
+    },
+    {
+        "code": "CHI",
+        "name": "Chile",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/330px-Flag_of_Chile.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+
+        "multi": [1, 2, 1.5, 0.5]
+    },
+    {
+        "code": "RUS",
+        "name": "Rusia",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWK2Ogt7enAVZtEQbuJzI_3yPFovnojI_PkG6W3MpgPw&s=10",
+
+        "multi": [1.5, 0.5, 1, 2]
+    },
+    {
+        "code": "BRA",
+        "name": "Brasil",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/1280px-Flag_of_Brazil.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+
+        "multi": [1.5, 1, 0.5, 2]
+    },
+    {
+        "code": "IND",
+        "name": "India",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyub2pkxBwc1vSfHqg1ivv1uw1PSl0-Jif8vHcsp5d0A&s=10",
+
+        "multi": [1, 1.5, 0.5, 2]
+    },
+    {
+        "code": "MEX",
+        "name": "Mexico",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/330px-Flag_of_Mexico.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+
+        "multi": [0.5, 1, 1.5, 2]
+    },
+    {
+        "code": "PER",
+        "name": "Peru",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Flag_of_Peru_%281825%E2%80%931884%29.svg/1280px-Flag_of_Peru_%281825%E2%80%931884%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+
+        "multi": [0.5, 1.5, 1, 2]
+    }
+]

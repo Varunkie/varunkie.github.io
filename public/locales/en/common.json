@@ -1,7 +1,8 @@
 {
   "forms": {
     "actions": {
-      "start": "Empezar"
+      "start": "Empezar",
+      "open": "Abrir"
     }
   }
 }

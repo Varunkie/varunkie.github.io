@@ -1,0 +1,822 @@
+[
+    {
+        "title": "¿Que tipo de regalo ofreceras a la cumpleañera como tributo?",
+        "options": [
+            {
+                "label": "Algo hecho a mano para demostrar mi amor",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Algun simbolo que represente nuestra amistad",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "2"
+                }
+            },
+            {
+                "label": "Comprare algo que le guste",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Mi presencia es suficiente",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "1"
+                }
+            }
+        ]
+    },
+    {
+        "title": "¿Qué es lo mas importante para ti para crecer como nación?",
+        "options": [
+            {
+                "label": "Hay que enfocarse en la educación, nuestro jovenes son el futuro",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Necesitamos velar por nuestras raices y enriquecernos con nuestra cultura",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Seguir nuestros principios y no desviarnos espiritualmente de nuestros ancestros",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Un ejercito fuerte para defendernos de nuestros enemigos",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "¿Quienes son tus enemigos?",
+        "options": [
+            {
+                "label": "Aquellos que amenazan mi propia soberania",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Aquellos que saquearon nuestros recursos hace muchisimos años",
+                "points": {
+                    "militar": "0",
+                    "science": "1",
+                    "culture": "2",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Aquellos que impiden que sea el mejor en todos los campos",
+                "points": {
+                    "militar": "0",
+                    "science": "1",
+                    "culture": "1",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "No tengo enemigos",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "2"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Si te ponen una pistola en la cien y debes dejar vivir a solo una persona, ¿a quien salvarias?",
+        "options": [
+            {
+                "label": "Chavez, nuestro comandante eterno",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Hitler, mein fuhrer",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Shirou Ishii, teniente general de la Unidad 731",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Osama bin Laden, emir general de Al Qaeda",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "2"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Vas por un campo de flores y te das cuenta que son bastante hermosas, piensas en llevarle una a la cumplañera, ¿cual te llevarias?",
+        "options": [
+            {
+                "label": "Unas rosas azules, perfectas para ella",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Unas nomeolvides, para siempre estar con ella",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Unas flores de loto, para que siempre saque lo mejor de ella",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Unas peonias rosadas, para declararle mi amistad eterna",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Si tienes la opcion de tirar bombas nucleares, ¿que continente te gustaria destruir primero?",
+        "options": [
+            {
+                "label": "Europa",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "America",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Asia",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Oceania",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Han secuestrado a la cumpleañera y solo tu junto a un grupo especializado de profesionales pueden salvarla, ¡rapido escoge a alguien!",
+        "options": [
+            {
+                "label": "Un grupo de policias entrenados para abatir a quien sea",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Un grupo de hackers especializados en penetrar cualquier tipo de seguridad",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Un grupo de estafadores encargados de engañar a los secuestradores para que liberen a su rehen",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Un grupo de millonarios que no se molestaran en pagar el rescate sin pedir nada a cambio",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Tras mucho esfuerzo y dedicacion has encontrado el One Piece, mientras abres el tesoro en tu mente se abren el sin fin de probabilidades de lo que puede ser... ¿Qué es justo lo que ves?",
+        "options": [
+            {
+                "label": "Los amigos que hice por el camino",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Todas las riquezas del mundo terrenal",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Un conocimiento prohibido que nadie mas puede saber",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Un objeto increible que me ayudará a sobrevivir cualquier adversidad",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "¿Qué es lo que mas te gusta en una persona?",
+        "options": [
+            {
+                "label": "Un cuerpo musculo, para que me ahorque",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Una inteligencia sin igual, para que me ahorque",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Una resposabilidad afectiva fuerte y serena, para que me ahorque",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Unos gustos parecidos al mio, para que me ahorque",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "¿Como piensas convertirte en la mejor civilizacion?",
+        "options": [
+            {
+                "label": "Destruire a todos mis enemigos, no quedará ninguno",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Buscare aliados para conseguir mis objetivos",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Convenceré a todo el mundo para que haga lo que yo quiera",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "2"
+                }
+            },
+            {
+                "label": "Me da miedo socializar, hare lo que pueda sin hablar con nadie",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "¿Cual de estos eventos te llama mas la atencion?",
+        "options": [
+            {
+                "label": "Un simporio donde las mentes mas brillantes del mundo discuten los avances de la humanidad",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Un museo de arte y musica que explora todo lo bello creado por el ser humano",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Una perenigracion por toda europa visitando las catedrales mas antiguas del mundo",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "2"
+                }
+            },
+            {
+                "label": "Un torneo de paintball donde compiten los deportistas mejor entrenados para mostrar habilidades sobrehumanas",
+                "points": {
+                    "militar": "2",
+                    "science": "1",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Acabas de morir y fuiste transportado a un mundo de fantasia medieval con dragones y hadas, un dios te concede un poder unico para sobrevivir en ese mundo, ¿qué escogerias?",
+        "options": [
+            {
+                "label": "Una habilidad que me permita analizar todo lo que yo quiera del otro mundo, nada me tomara por sorpresa",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Una fuerza y resistencia incomparable para que nada ni nadie pueda hacerme daño",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Una forma de seguir hablando con ese dios para pedir consejos de como escapar de las adversidades",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Una magia que me permita materializar lo que yo quiera tal cual pueda imaginarmelo por completo",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Estas en el cerro y tienes que ganarle al diablo, este te propone escoger el juego, ¿que usas para salvar tu alma?",
+        "options": [
+            {
+                "label": "Tiraria una moneda, mi destino como ganador impide mi derrota",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "2"
+                }
+            },
+            {
+                "label": "Un juego en el que sea bueno, mis habilidades me ayudaran a ganar",
+                "points": {
+                    "militar": "1",
+                    "science": "2",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Le retaria a un duelo de baile, como en las antiguas leyendas",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Negociaria mi alma a cambio de otra cosa, si no puedo ganar al menos me llevare algo de esto",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Te toca escoger tu fursona, una decision muy importante pues tu dresscode dependera de si consigues el fursuit, ¡piensalo bien!",
+        "options": [
+            {
+                "label": "Me representa el leon, un felino fuerte y soberano de todos los animales terrestres.",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Me representa el cuervo, un ave extremadamente inteligente con una memoria excelente.",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Me representa el lobo, un canino que dirige su manada como el verdadero alfa que es.",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Me representa el mono, hijo lejano de nuestros antepasasos siendo todo lo que una vez fuimos",
+                "points": {
+                    "militar": "0",
+                    "science": "1",
+                    "culture": "0",
+                    "religion": "2"
+                }
+            }
+        ]
+    },
+    {
+        "title": "En la fiesta se decidira cual pais es el mejor de todos, y obviamente el tuyo tiene que ganar dicho titulo, ¿cual es tu estrategia para lograr eso?",
+        "options": [
+            {
+                "label": "Usaré el himno de mi pais para representar nuestra fuerza",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Mis vestimentas por si sola mostraran la rica cultura que poseemos",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Aprenderé todo lo que pueda de mi pais para dejar en ridiculo a todos los demas",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "No necesito convencer a nadie, mi pais será el mejor de forma indiscutible, nadie va a poder ganarme",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "1"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Estas en problemas y necesitas MUCHISIMO dinero. Tienes una deuda horrible encima y si no pagas segurametne vas a nadar con los peces, ¿Cual es tu plan?",
+        "options": [
+            {
+                "label": "Rezarle a Dios e intentar ganar la loteria",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            },
+            {
+                "label": "Invetir en criptos en el mercado de activos",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Armarme de valor e ir a robar un banco",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Vender todas mis pertenencias esperando un milagro",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "1"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Cuatro paises te han declarado su amor y solo puedes escoger a uno. ¿Qué usas como criterio para decidir el mejor candidato?",
+        "options": [
+            {
+                "label": "Quien tenga mas dinero, ¡un matrimonio me haria millonario!",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Tomaria una cita con cada uno y veria con quien tengo mas quimica",
+                "points": {
+                    "militar": "0",
+                    "science": "1",
+                    "culture": "1",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Lo echaria a la suerte, los dados me diran quien es el indicado",
+                "points": {
+                    "militar": "0",
+                    "science": "1",
+                    "culture": "0",
+                    "religion": "2"
+                }
+            },
+            {
+                "label": "Les haria luchar en un juego de muerte y el que quede vivo sera mi enamorado",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            }
+        ]
+    },
+    {
+        "title": "Si no fueras invitado a una fiesta... ¿te sentirías mal?",
+        "options": [
+            {
+                "label": "La verdad es que no, suelen ignorarme en esas cosas",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Si es de mis amigos cercanos si me sentiría mal",
+                "points": {
+                    "militar": "1",
+                    "science": "2",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "No realmente, tengo muchas fiestas a la que ir",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "0"
+                }
+            },
+            {
+               "label": "Siempre, es una lastima perderse una buena fiesta",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "1",
+                    "religion": "2"
+                }
+            }
+        ]
+    },
+    {
+        "title": "¡Es momento de golpear la piñata! ¿Cuál es tu plan?",
+        "options": [
+            {
+                "label": "Me reservaré mi ataque especial para el mejor momento, ¡Destruiré esa piñata!",
+                "points": {
+                    "militar": "3",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Si le doy a la piñata con un buen ángulo seguro que la rompo más rapido",
+                "points": {
+                    "militar": "0",
+                    "science": "3",
+                    "culture": "0",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Es mi momento de brillar... seré la estrella del espectaculo",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "3",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Lo importante es participar, quiero divertirme con mis amigos",
+                "points": {
+                    "militar": "0",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "3"
+                }
+            }
+        ]
+    },
+    {
+        "title": "No encuentras nada que hacer en la fiesta y te estas aburriendo un poco, ¿qué haces?",
+        "options": [
+            {
+                "label": "Me quedaría en mi telefono hasta que pase algo",
+                "points": {
+                    "militar": "0",
+                    "science": "2",
+                    "culture": "1",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Me quedaría hablando con mis amigos cercanos",
+                "points": {
+                    "militar": "2",
+                    "science": "0",
+                    "culture": "0",
+                    "religion": "1"
+                }
+            },
+            {
+                "label": "Pondría buena música y me pondría a bailar, seguro se me unen rápido",
+                "points": {
+                    "militar": "1",
+                    "science": "0",
+                    "culture": "2",
+                    "religion": "0"
+                }
+            },
+            {
+                "label": "Me quedaría viendo a los demás a ver si encuentro algo que hacer",
+                "points": {
+                    "militar": "0",
+                    "science": "1",
+                    "culture": "0",
+                    "religion": "2"
+                }
+            }
+        ]
+    }
+]
