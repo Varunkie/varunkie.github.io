@@ -19,7 +19,7 @@ const Layout = ({ children, transitionStage, displayLocation, ...rest }) => {
   return (
     <Data>
       <Theme className={`text-font outfit relative flex flex-col bg-div selection:bg-select selection:text-select-bold`}>
-        <div className="fixed w-20 h-20 z-10 flex justify-end items-end">
+        <div className="ml-5 mt-5 fixed w-20 h-20 z-10 flex justify-end items-end">
           <audio autoPlay loop muted ref={audioRef}>
             <source src="theme.mp3" type="audio/mpeg" />
             Your browser does not support the audio tag.

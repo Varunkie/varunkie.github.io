@@ -5,7 +5,6 @@ import questions from "../../resources/content/questions_v2.json";
 
 import routes from '../../settings/routes/backend.routes';
 import ns from '../../settings/routes/locales.routes';
-import images from "../../resources/images";
 
 import { useTranslation, Trans } from "react-i18next";
 import { useState, useContext, useCallback, useEffect } from 'react';
@@ -21,8 +20,9 @@ import { WindowWithBorder } from "../../components/styles/CustomWindow";
 import { generateQuestions, calculateResults, getItem } from "../../utils/algorythms/ResultMath";
 
 export const NUMBER_OF_QUESTIONS = 20;
-export const TOKEN_VERSION = "v1";
-export const DEBUG_MODE = true;
+export const TOKEN_VERSION = "v2";
+export const DEBUG_MODE = false;
+export const ONLINE_MODE = true;
 
 export const NewForm = () => {
   const { t } = useTranslation([ns.form, ns.common]);
@@ -38,27 +38,39 @@ export const NewForm = () => {
 
   const checkCountry = useCallback((code, defaultValue) => {
     axios.get(routes.player, { params: { code }})
-      .then(result => result.json())
+      //.then(result => result.json())
       .then(res => {
+        if (DEBUG_MODE) console.log(res);
         setLocalData(temp => ({ ...temp, country: res.data }));
       }).catch(err => {
-        if (DEBUG_MODE && defaultValue) 
+        if (!ONLINE_MODE && defaultValue) 
           setLocalData(temp => ({ ...temp, country: defaultValue }));
       });
   }, [setLocalData]);
 
   const updatePlayer = useCallback(() => {
     const results = calculateResults(localData);
+    if (DEBUG_MODE) console.log(results);
     axios.post(routes.player, { ...localData, results })
       .then(res => {
         checkCountry(localData.data.code);
       }).catch(err => {
-        if (DEBUG_MODE) checkCountry(localData.data.code, results[0].code);
+        if (!ONLINE_MODE) checkCountry(localData.data.code, results[0].code);
         else setError("form.errors.submit");
       });
 
     setLocalData(temp => ({ ...temp, results }));
   }, [localData, setLocalData, setError, checkCountry]);
+
+  const deletePlayer = useCallback(() => {
+    axios.delete(routes.player + "/" + localData.data.code)
+      .then(res => {
+        setLocalData({});
+      }).catch(err => {
+        if (!ONLINE_MODE)
+          setLocalData({});
+      });
+  }, [localData]);
 
   /* -------------------------- */
 
@@ -86,7 +98,7 @@ export const NewForm = () => {
           <WindowWithBorder className="w-9/10 xs:w-3/4 md:w-1/2 space-y-4 my-12 px-4 items-center">
             {
               error != null ? <FormWithError>{t(error)}</FormWithError>
-                : result ? <FormWithResult t={t} result={result} data={localData} repeatForm={repeatForm} />
+                : result ? <FormWithResult t={t} result={result} data={localData} repeatForm={deletePlayer} />
                   : <FormWithSubmit t={t} data={localData} updatePlayer={updatePlayer} repeatForm={repeatForm} />
             }
           </WindowWithBorder>
@@ -99,7 +111,8 @@ export const NewForm = () => {
           </div>
 
           <FormWithCode t={t} 
-            data={localData} setData={setLocalData} />
+            data={localData} setData={setLocalData} 
+            checkCountry={checkCountry} />
 
           <WaveContainer className="bg-div-bg relative" fill="fill-div-bg" height="50" top>
             <div className="w-4/5 sm:w-2/3 py-8 space-y-8">
@@ -120,7 +133,7 @@ export const NewForm = () => {
   </>);
 };
 
-const FormWithCode = ({ t, data, setData }) => {
+const FormWithCode = ({ t, data, setData, checkCountry }) => {
   const [code, setCode] = useState("");
   const submitted = data && data.data;
 
@@ -128,6 +141,7 @@ const FormWithCode = ({ t, data, setData }) => {
     if (people[code]) {
       const array = generateQuestions(NUMBER_OF_QUESTIONS);
       setData({ data: people[code], indexes: array, values: { index: 0, options: [] }, token: TOKEN_VERSION });
+      checkCountry(code);
     } else {
       setData({ error: { type: "no-list" }});
     }

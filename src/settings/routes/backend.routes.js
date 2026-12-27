@@ -1,7 +1,6 @@
-export const BASE_URL = "www.urlinventada.com///"
+export const BASE_URL = "https://civilization-backend.netlify.app/"
 
 export const routes = {
-  country: BASE_URL + "/country",
   player: BASE_URL + "/player",
 };
 
