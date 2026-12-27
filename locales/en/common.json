@@ -2,9 +2,7 @@
   "forms": {
     "actions": {
       "start": "Empezar",
-      "submit": "Agregar",
-      "back": "Regresar",
-      "again": "Enviar otra"
+      "open": "Abrir"
     }
   }
 }
