@@ -1,6 +1,12 @@
 {
-    "A4M1N": {
-        "code": "A4M1N",
+    "INVITADO": {
+        "code": "INVITADO",
+        "name": "Invitado",
+        "gender" : "male",
+        "done": "1"
+    },
+    "ADMIN0": {
+        "code": "ADMIN0",
         "name": "Admin",
         "gender" : "male",
         "done": "1"

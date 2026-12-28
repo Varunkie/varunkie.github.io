@@ -1,23 +1,31 @@
 import questions from "../../resources/content/questions_v2.json";
 import countries from "../../resources/content/countries.json";
+import people from "../../resources/content/people.json";
+
+export const TOKEN_VERSION = "v2";
+
+export const createData = (code) => {
+  const array = generateQuestions(questions.length);
+  return ({ data: people[code], indexes: array, values: { index: 0, options: [] }, token: TOKEN_VERSION });
+}
 
 export const generateQuestions = (limit = 10) => {
-    const array = [];
-    for (let i = 0; i < limit; i++) {
-      let initial_index = Math.floor(Math.random() * questions.length);
-      let current_index = initial_index;
-      while (array.some(value => value === current_index))
-      {
-        if (current_index + 1 === questions.length)
-          current_index = 0;
-        else
-          current_index += 1;
+  const array = [];
+  for (let i = 0; i < limit; i++) {
+    let initial_index = Math.floor(Math.random() * questions.length);
+    let current_index = initial_index;
+    while (array.some(value => value === current_index))
+    {
+      if (current_index + 1 === questions.length)
+        current_index = 0;
+      else
+        current_index += 1;
 
-        if (current_index === initial_index) break;
-      }
-      array.push(current_index);
-    } 
-    return array;
+      if (current_index === initial_index) break;
+    }
+    array.push(current_index);
+  } 
+  return array;
 };
 
 export const calculateResults = (data) => {

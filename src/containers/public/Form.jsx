@@ -17,68 +17,65 @@ import { SubmitButton } from "../../components/styles/CustomButton";
 import { InputWithButton, RadioWithButton } from "../../components/styles/CustomInput";
 import { WindowWithBorder } from "../../components/styles/CustomWindow";
 
-import { generateQuestions, calculateResults, getItem } from "../../utils/algorythms/ResultMath";
+import { calculateResults, getItem, createData } from "../../utils/algorythms/ResultMath";
 
-export const NUMBER_OF_QUESTIONS = 20;
-export const TOKEN_VERSION = "v2";
-export const DEBUG_MODE = false;
-export const ONLINE_MODE = true;
+export const NUMBER_OF_QUESTIONS = questions.length;
+export const ONLINE_MODE = false;
+export const DEBUG_MODE = true;
 
 export const NewForm = () => {
   const { t } = useTranslation([ns.form, ns.common]);
-  const { localData, setLocalData } = useContext(Context);
+  const [localData, setLocalData] = useState(() => createData("INVITADO"));
+  //const { localData, setLocalData } = useContext(Context);
   const result = getItem(localData.country);
   const [error, setError] = useState();
 
   /* -------------------------- */
 
-  const repeatForm = useCallback(() => {
-    setLocalData({});
-  }, [setLocalData]);
-
   const checkCountry = useCallback((code, defaultValue) => {
-    axios.get(routes.player, { params: { code }})
-      //.then(result => result.json())
-      .then(res => {
-        if (DEBUG_MODE) console.log(res);
-        setLocalData(temp => ({ ...temp, country: res.data }));
-      }).catch(err => {
-        if (!ONLINE_MODE && defaultValue) 
-          setLocalData(temp => ({ ...temp, country: defaultValue }));
-      });
+    if (ONLINE_MODE)
+      axios.get(routes.player, { params: { code }})
+        //.then(result => result.json())
+        .then(res => { setLocalData(temp => ({ ...temp, country: res.data })); })
+        .catch(err => {});
+    else if (defaultValue)
+      setLocalData(temp => ({ ...temp, country: defaultValue }));
   }, [setLocalData]);
 
   const updatePlayer = useCallback(() => {
     const results = calculateResults(localData);
     if (DEBUG_MODE) console.log(results);
-    axios.post(routes.player, { ...localData, results })
-      .then(res => {
-        checkCountry(localData.data.code);
-      }).catch(err => {
-        if (!ONLINE_MODE) checkCountry(localData.data.code, results[0].code);
-        else setError("form.errors.submit");
-      });
 
-    setLocalData(temp => ({ ...temp, results }));
+    if (ONLINE_MODE)
+      axios.post(routes.player, { ...localData, results })
+        .then(res => { checkCountry(localData.data.code); })
+        .catch(err => { setError("form.errors.submit"); });
+    else
+      checkCountry(localData.data.code, results[0].code);
   }, [localData, setLocalData, setError, checkCountry]);
 
   const deletePlayer = useCallback(() => {
-    axios.delete(routes.player + "/" + localData.data.code)
-      .then(res => {
-        setLocalData({});
-      }).catch(err => {
-        if (!ONLINE_MODE)
-          setLocalData({});
-      });
+    if (ONLINE_MODE)
+      axios.delete(routes.player + "/" + localData.data.code)
+        .then(res => { setLocalData({}); })
+        .catch(err => { });
+    else
+      setLocalData({});
   }, [localData]);
+
+  const repeatForm = useCallback(() => {
+    setLocalData({});
+  }, [setLocalData]);
 
   /* -------------------------- */
 
+  /*
   useEffect(() => {
     if (localData && !localData.token) {
       setLocalData(temp => ({ ...temp, data: people[temp.data.code], token: TOKEN_VERSION }));
     }
   }, [setLocalData]);
+  */
 
   useEffect(() => {
     if (localData && localData.data && localData.data.code)
@@ -139,8 +136,7 @@ const FormWithCode = ({ t, data, setData, checkCountry }) => {
 
   const checkCode = useCallback(() => {
     if (people[code]) {
-      const array = generateQuestions(NUMBER_OF_QUESTIONS);
-      setData({ data: people[code], indexes: array, values: { index: 0, options: [] }, token: TOKEN_VERSION });
+      setData(createData(code));
       checkCountry(code);
     } else {
       setData({ error: { type: "no-list" }});
@@ -255,7 +251,7 @@ const FormWithSubmit = ({ t, data, updatePlayer, repeatForm }) => {
         onClick={updatePlayer}>
           {t("form.buttons.submit")} 
       </SubmitButton>
-      { (DEBUG_MODE || data.data.code === "A4M1N") && 
+      { DEBUG_MODE && 
         <SubmitButton className="px-4 py-2"
           onClick={repeatForm}>
             Repetir
@@ -291,7 +287,7 @@ const FormWithResult = ({ t, result, data, repeatForm }) => {
     </p>
 
     <div className="flex mx-auto space-x-4">
-      { (DEBUG_MODE || data.data.code === "A4M1N") && 
+      { DEBUG_MODE && 
         <SubmitButton className="px-4 py-2"
           onClick={repeatForm}>
             Repetir
